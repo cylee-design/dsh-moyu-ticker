@@ -1,4 +1,4 @@
 {
-  "meta.title": "Gate Contract Ticker",
-  "meta.description": "A quiet ticker in the sidebar foot showing Gate USDT-margined perpetual futures for MU, SK hynix and SanDisk. Fetches directly from Gate's public API every 60 seconds; no token cost and no conversation load."
+  "meta.title": "DSH Slack-off Market Watcher",
+  "meta.description": "Check on-chain perpetual futures prices at work, quietly. Shows MU, SK hynix and SanDisk in the sidebar foot, refreshed every 60 seconds with no token cost and no conversation load."
 }

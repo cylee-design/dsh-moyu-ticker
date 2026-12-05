@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "低调的链上美股合约行情小条：侧边栏底部直接显示 MU/SK hynix/SNDK 的 Gate 永续合约涨跌，不进对话、不耗 token。",
+  "description": "DSH 摸鱼看盘插件：查看链上合约价格，方便上班看盘。侧边栏底部一行小字显示 MU/SK hynix/SNDK 的 Gate 永续合约涨跌，不进对话、不耗 token。",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",

@@ -1,6 +1,6 @@
-# Gate 合约行情条
+# DSH 摸鱼看盘插件
 
-一个给 [DeepSeek Harness](https://github.com/ccch1mneyyy/dsh-Go) 用的侧边栏小插件：把你在盯的链上永续合约涨跌，做成左下角一行小字，瞄一眼就够了。
+一个给 [DeepSeek Harness](https://github.com/ccch1mneyyy/dsh-Go) 用的侧边栏小插件：查看链上合约价格，方便上班看盘。左下角一行小字，瞄一眼就够了。
 
 ![侧边栏效果](assets/screenshot-hd.png)
 
