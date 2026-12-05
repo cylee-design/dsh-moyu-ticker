@@ -2,7 +2,7 @@
 
 一个给 [DeepSeek Harness](https://github.com/ccch1mneyyy/dsh-Go) 用的侧边栏小插件：把你在盯的链上永续合约涨跌，做成左下角一行小字，瞄一眼就够了。
 
-![侧边栏效果](assets/screenshot.png)
+![侧边栏效果](assets/screenshot-hd.png)
 
 ## 它解决什么
 
