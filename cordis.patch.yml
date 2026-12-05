@@ -1,0 +1,3 @@
+- insert:
+    - id: gate-contract-ticker
+      name: '@local/gate-contract-ticker'

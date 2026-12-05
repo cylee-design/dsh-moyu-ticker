@@ -1,0 +1,4 @@
+{
+  "meta.title": "Gate 合约行情条",
+  "meta.description": "在侧边栏底部低调显示 MU、SK 海力士、闪迪的 Gate U 本位永续合约涨跌。每 60 秒直接从 Gate 公开接口取数，不耗 token、不载入对话上下文。"
+}
